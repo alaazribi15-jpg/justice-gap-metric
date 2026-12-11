@@ -1,0 +1,29 @@
+# R session files
+.RData
+.Rhistory
+.Rproj.user/
+
+# Saved intermediate results (rebuilt by the script)
+*.rds
+
+# Raw and intermediate data (too large / rebuilt from source; see data/README.md)
+data/raw/
+data/interim/
+data/clean/
+
+# renv: installed packages are rebuilt from renv.lock
+renv/library/
+renv/staging/
+renv/local/
+renv/cellar/
+renv/python/
+renv/sandbox/
+
+# Working notes
+logs/
+notebooks/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
